@@ -7,7 +7,7 @@ import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 
-const FOOTER_SHA256 = '554f121ce6a5a4998b25bda874c47074c548b3caf0bdaf79f5fe92bc6ce0dd31'
+const FOOTER_SHA256 = 'c18aab51d71e62ad70d36187e8688435a77ce13d6299a0530991b783525b7abe'
 const html = readFileSync(new URL('../../index.html', import.meta.url), 'utf8')
 
 describe('HintWise footer', () => {

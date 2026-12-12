@@ -2,7 +2,7 @@
 
 A full-stack ranked-choice voting web app. Admins create contests, invite voters, and let the app compute winners using a step-by-step Single Transferable Vote (STV/IRV) algorithm.
 
-**Live app:** https://ranked-voting.hintwise.org/login (part of [HintWise](https://studio.hintwise.org/); the old address, https://ranked-voting.netlify.app, answers 301 to the same path there)
+**Live app:** https://ranked-voting.hintwise.org/login (part of [HintWise](https://hintwise.org/); the old address, https://ranked-voting.netlify.app, answers 301 to the same path there)
 
 ## Features
 
